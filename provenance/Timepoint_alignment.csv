@@ -1,0 +1,5 @@
+Biological_window,Discovery_label,Independent_label,Operational_analysis_label,Independent_day_verified,Discovery_exact_day_verified,Alignment_status,Interpretation
+Baseline,C2D01,V2D0,D0,True,False,PROTOCOL_SUPPORTED_OPERATIONAL_ALIGNMENT,Discovery GEO labels are preserved. Exact label-to-elapsed-day correspondence remains incompletely documented.
+Early,C2D02,V2D1,Day1,True,False,PROTOCOL_SUPPORTED_OPERATIONAL_ALIGNMENT,Discovery GEO labels are preserved. Exact label-to-elapsed-day correspondence remains incompletely documented.
+Intermediate,C2D04,V2D3,Day3,True,False,PROTOCOL_SUPPORTED_OPERATIONAL_ALIGNMENT,Discovery GEO labels are preserved. Exact label-to-elapsed-day correspondence remains incompletely documented.
+Later,C2D08,V2D7,Day7,True,False,PROTOCOL_SUPPORTED_OPERATIONAL_ALIGNMENT,Discovery GEO labels are preserved. Exact label-to-elapsed-day correspondence remains incompletely documented.

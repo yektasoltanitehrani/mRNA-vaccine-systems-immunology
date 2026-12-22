@@ -1,0 +1,15 @@
+{
+  "source_zip_sha256": "6b69fe5694e3ce6a58d3f63c9428cca5271f2ca9b5c49b3dc619bf555672a5cb",
+  "original_cells_retained": 19,
+  "new_configuration_cells": 1,
+  "excluded_original_cells": [
+    12,
+    13
+  ],
+  "python_compile_passed": 20,
+  "r_scripts_byte_identical": 3,
+  "analysis_executed": false,
+  "end_to_end_verified": false,
+  "redistribution_review": "CONSERVATIVE_CONTENT_SCREEN_COMPLETED",
+  "public_release": "CANDIDATE_PREPARED_NOT_PUBLISHED"
+}

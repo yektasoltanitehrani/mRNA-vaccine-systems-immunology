@@ -1,0 +1,18 @@
+Component,Metric,Value
+Transcriptomics,Discovery participants,23
+Transcriptomics,Discovery BOOST samples,217
+Transcriptomics,Independent participants,10
+Transcriptomics,Independent BOOST samples,32
+Replication,Common genes,10308
+Replication,Directionally replicated early genes,336
+Replication,Robust shared early DEGs,291
+Systems immunology,Significant ORA pathways,81
+Systems immunology,Conserved early GSEA pathways,138
+Systems immunology,ORA-GSEA supported pathways,58
+Temporal dynamics,Early conserved pathways,138
+Temporal dynamics,Intermediate conserved pathways,8
+Temporal dynamics,Later conserved pathways,3
+Serology,Original observations,125
+Serology,Recorded full identifiers,25
+Serology,Robust paired comparisons,12
+Serology,Exploratory infection findings,4

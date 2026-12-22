@@ -1,0 +1,49 @@
+Check,Passed
+Three primary contrasts,True
+D1_vs_D0: expected DEG count,True
+D1_vs_D0: direction count agreement,True
+D3_vs_D0: expected DEG count,True
+D3_vs_D0: direction count agreement,True
+D7_vs_D0: expected DEG count,True
+D7_vs_D0: direction count agreement,True
+Six sensitivity contrasts,True
+Sensitivity gene universe,True
+Day 1 sensitivity models,True
+Day 1 effect correlation above 0.98,True
+Day 1 DEG direction retention,True
+Common gene universe,True
+Robust signature size,True
+Robust genes within common universe,True
+Directional replication count,True
+Shared DEG count,True
+Robust DEG count,True
+Exact robust gene identity,True
+Independent reconstruction of 291 genes,True
+Robust upregulated genes,True
+Robust downregulated genes,True
+Mapped common genes,True
+Unique mapped gene symbols,True
+All 291 signature genes preserved,True
+Mapped robust genes,True
+953 ORA pathway records,True
+81 significant ORA pathways,True
+Valid ORA background,True
+Valid ORA query,True
+Valid ORA probabilities,True
+953 integrated GSEA pathways,True
+138 conserved GSEA pathways,True
+Exact conserved pathway reconstruction,True
+113 conserved positive pathways,True
+25 conserved negative pathways,True
+58 GSEA and ORA supported pathways,True
+2859 unique temporal pathway records,True
+Day1: conserved pathway count,True
+Day3: conserved pathway count,True
+Day7: conserved pathway count,True
+Day 1 GSEA pathway identities preserved,True
+Day 1 discovery NES preserved,True
+Day 1 independent NES preserved,True
+Original repository has 70 tracked files,True
+Original tracked files unchanged,True
+Original recovered commit preserved,True
+Recovered tree identity preserved,True

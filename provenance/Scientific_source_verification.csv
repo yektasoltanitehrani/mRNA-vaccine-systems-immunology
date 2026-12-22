@@ -1,0 +1,11 @@
+Topic,Source,Section,Evidence,Status
+Discovery sampling protocol,https://doi.org/10.1126/sciadv.abp9961,Results; Materials and Methods,Blood transcriptomics before vaccination and daily after both vaccine doses.,SOURCE_SUPPORTED
+Independent sampling protocol,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276544,Overall design,"D0 before vaccination; D1, D3 and D7 after each vaccination.",VERIFIED
+Discovery GEO timepoint labels,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190001,Sample metadata,"C2D01, C2D02, C2D04 and C2D08 are the recorded BOOST timepoints.",VERIFIED_LABELS
+Serological sampling,https://doi.org/10.1126/sciadv.abp9961,Sampling protocol,Serological samples were scheduled before vaccination and on post-dose days 7 and 14.,SOURCE_SUPPORTED
+Vaccine dose intervals,https://unige.iris.cineca.it/bitstream/11567/1100553/1/Rincahi%202022%20Sci%20Adv%20nex.pdf,"Materials and Methods, page 19",Typical intervals were 21 days for Pfizer and 29 days for Moderna.,SOURCE_SUPPORTED
+Antibody assay,https://unige.iris.cineca.it/bitstream/11567/1100553/1/Rincahi%202022%20Sci%20Adv%20nex.pdf,"Multiplex serological assay, page 20",Multiplex antigen-coupled bead assay with fluorescence-based antibody detection.,SOURCE_SUPPORTED
+Antibody measurement scale,https://unige.iris.cineca.it/bitstream/11567/1100553/1/Rincahi%202022%20Sci%20Adv%20nex.pdf,"Multiplex serological assay, page 20",MFI-based antibody response index relative to pooled negative controls. Original reported values retained; normalization orientation not independently established.,PARTIALLY_VERIFIED
+Vaccine composition,https://doi.org/10.1126/sciadv.abp9961,Results versus Materials and Methods,Results and Methods report different Pfizer/Moderna participant counts.,SOURCE_INCONSISTENCY
+Serology identifier inconsistency,https://doi.org/10.1126/sciadv.abp9961,Table 1 versus Supplementary File S1,[identifier withheld] occurs in Table 1 while [identifier withheld] occurs in Supplementary File S1. No assumed identity correction performed.,UNRESOLVED
+Participant linkage,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE190001,"GEO, SRA and BioSample audit",No verified CVX-to-PZB/MDA correspondence recovered from inspected public metadata.,BLOCKED

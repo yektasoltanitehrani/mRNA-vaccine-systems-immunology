@@ -1,0 +1,21 @@
+{
+  "scientific_analysis": "COMPLETED_WITH_LIMITATIONS",
+  "source_code": "ADAPTED_AND_STATICALLY_SCREENED",
+  "phase6A": "COMPLETED",
+  "phase6B": "BLOCKED",
+  "rna_antibody_association_performed": false,
+  "end_to_end_execution_verified": false,
+  "redistribution_review": "CONSERVATIVE_CONTENT_SCREEN_COMPLETED",
+  "individual_serology_figures_held": [
+    "Figure_1_Longitudinal_antibody_trajectories.png",
+    "Figure_1_Longitudinal_antibody_trajectories.svg",
+    "Figure_2_Primary_S1_paired_response.png",
+    "Figure_2_Primary_S1_paired_response.svg",
+    "Figure_5_Previous_infection_response.png",
+    "Figure_5_Previous_infection_response.svg"
+  ],
+  "github_upload": "PRIVATE_VERSION_UPLOADED",
+  "original_repository_preserved": true,
+  "third_party_gene_membership_lists": "EXCLUDED_FROM_PUBLIC_TABLES",
+  "public_release": "CANDIDATE_PREPARED_NOT_PUBLISHED"
+}

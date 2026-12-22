@@ -1,0 +1,11 @@
+Check,Passed
+Common gene universe,True
+Robust genes,True
+Conserved pathways,True
+Temporal conservation,True
+Immune heatmap finite,True
+Humoral comparisons,True
+Ten main figure files,True
+Ten supplementary files,True
+All figure files nonempty,True
+Twenty manifest records,True

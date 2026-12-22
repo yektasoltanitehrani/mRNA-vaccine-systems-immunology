@@ -1,0 +1,9 @@
+Check,Passed
+Six immune pathways selected,True
+All pathways conserved,True
+TNF pathway included,True
+Heatmap dimensions 6 x 6,True
+All NES values finite,True
+Four corrected figure files,True
+Corrected figures nonempty,True
+Twenty original figure files unchanged,True

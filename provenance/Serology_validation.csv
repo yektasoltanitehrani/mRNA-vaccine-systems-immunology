@@ -1,0 +1,32 @@
+Check,Passed
+Cell 1 validation preserved,True
+Cell 2 validation preserved,True
+Cell 3 validation preserved,True
+Original 125 serology observations preserved,True
+Original 25 recorded IDs preserved,True
+Main paired records preserved,True
+Sensitivity paired records preserved,True
+Twelve statistical comparisons preserved,True
+Twelve sensitivity comparisons preserved,True
+Twelve infection comparisons preserved,True
+All twelve main Holm results significant,True
+All twelve sensitivity Holm results significant,True
+All twelve responses robust,True
+Eleven sensitivity sign tests significant,True
+Four significant infection comparisons,True
+Primary main sample size,True
+Primary sensitivity sample size,True
+Primary main response direction,True
+Primary sensitivity response direction,True
+Primary main median FC,True
+Primary sensitivity median FC,True
+Primary main Wilcoxon P,True
+Primary maximum positive effect size,True
+Primary infection subgroup sizes,True
+Twelve final integrated antibody results,True
+All final results robust,True
+Five figures in two formats,True
+All figure files exist and are nonempty,True
+Scientific limitations recorded,True
+Revised decision saved,True
+No unsupported RNA-antibody linkage claim,True

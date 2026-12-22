@@ -1,0 +1,26 @@
+Check,Passed
+Initial scientific audit,True
+Updated scientific integration,True
+Integrated figures,True
+Corrected figures,True
+Final serological analysis,True
+291 robust shared genes,True
+138 conserved pathways,True
+58 ORA-GSEA pathways,True
+Six selected immune pathways,True
+All selected pathways conserved,True
+Phase 6A completed,True
+Phase 6B correctly blocked,True
+No unsupported RNA-antibody association,True
+Ten final main figure files available,True
+Manifest verified: Final_figure_SHA256_manifest.csv,True
+Manifest verified: Corrected_figure_manifest.csv,True
+Original commit unchanged,True
+Original tracked files unchanged,True
+Eight Markdown documents created,True
+All documentation files nonempty,True
+Corrected final figure selection,True
+Ten figure destinations unique,True
+Participant linkage limitation documented,True
+Exact timing limitation documented,True
+Discovery rerun limitation documented,True

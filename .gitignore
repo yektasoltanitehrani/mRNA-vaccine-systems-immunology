@@ -1,0 +1,33 @@
+# Local environments and caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+local_packages/
+
+# Large intermediate datasets
+*.rds
+*.RData
+*.h5ad
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+*.tar
+*.tar.gz
+*.zip
+*.xls
+*.xlsx
+data/raw/
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db

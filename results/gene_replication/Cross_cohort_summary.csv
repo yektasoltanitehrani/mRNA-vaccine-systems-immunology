@@ -1,0 +1,4 @@
+Timepoint,Discovery_contrast,Independent_contrast,Common_genes,Jointly_testable_genes,Finite_effect_genes,Pearson_r,Spearman_rho,All_direction_denominator,All_direction_agreement_pct,Discovery_DEGs_common,Independent_DEGs_common,Replication_eligible,Discovery_DEGs_same_direction,Discovery_DEG_direction_pct,Directionally_replicated,Replication_pct,Shared_same_direction_DEGs,Shared_upregulated,Shared_downregulated,Opposite_direction_DEGs,Robust_shared_DEGs
+Day1,C2D02_vs_C2D01,D1_vs_D0,10308,10308,10308,0.8440382455188462,0.7225064886104228,10308,76.21265036864571,356,615,356,354,99.43820224719101,336,94.38202247191012,296,294,2,0,291
+Day3,C2D04_vs_C2D01,D3_vs_D0,10308,10308,10308,0.2986557943120889,0.14218551540400576,10308,53.851377570818784,13,36,13,12,92.3076923076923,10,76.92307692307692,9,9,0,0,2
+Day7,C2D08_vs_C2D01,D7_vs_D0,10308,10308,10308,-0.028137315681276164,-0.06096839185044455,10308,47.92394256887854,1,2,1,1,100.0,1,100.0,0,0,0,0,0
